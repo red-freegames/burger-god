@@ -901,7 +901,7 @@ function celebrate(idx){
 function showInfo(title,body){$('iTitle').textContent=title;$('iBody').innerHTML=body;$('info').classList.add('show');}
 function shareX(){
   const t=TITLES[S.titleIdx];
-  const text=`年間売上${fmt(S.maxAnnual)}円、称号『${t.name}』になりました！🍔 #バーガーGOD`;
+  const text=`年間売上${fmt(S.maxAnnual)}円、称号『${t.name}』になりました！🍔 #バーガーGOD #REDFREEGAMES`;
   window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(CONFIG.SHARE_URL),'_blank','noopener');
 }
 
